@@ -4,18 +4,25 @@ on:
   push:
     branches:
       - main
+    paths:
+      - README.md
   workflow_dispatch:
   schedule:
-    # Runs at 12am UTC
-    - cron: '0 0 * * *'
+    # 00:00 Türkiye time (21:00 UTC)
+    - cron: '0 21 * * *'
 
 permissions:
   contents: write
+
+concurrency:
+  group: waka-readme
+  cancel-in-progress: true
 
 jobs:
   update-readme:
     name: Update this repo's README
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: athul/waka-readme@master
         with:
