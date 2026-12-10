@@ -11,7 +11,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+INI        14 mins               ████████████▓░░░░░░░░░░░░   50.61 %
+Markdown   6 mins                ██████▒░░░░░░░░░░░░░░░░░░   25.05 %
+Other      3 mins                ███▒░░░░░░░░░░░░░░░░░░░░░   13.78 %
+C++        1 min                 █▒░░░░░░░░░░░░░░░░░░░░░░░   05.64 %
+Python     1 min                 █▒░░░░░░░░░░░░░░░░░░░░░░░   04.85 %
 ```
 
 <!--END_SECTION:waka-->
